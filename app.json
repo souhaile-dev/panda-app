@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "PANDA",
+    "slug": "panda-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "ma.rabat.panda"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "ma.rabat.panda"
+    },
+    "assetBundlePatterns": ["**/*"]
+  }
+}
